@@ -1,33 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 74" width="250" height="74" preserveAspectRatio="none" role="img" aria-label="LinkedIn">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 70" width="220" height="70" role="img" aria-label="💼 LinkedIn">
 <style>
-  text{font-family:'Outfit','Plus Jakarta Sans','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif;fill:#3d3360}
+  text{font-family:'Quicksand','Nunito','Segoe UI Rounded','Segoe UI',system-ui,-apple-system,sans-serif;fill:#3d3360}
   .mono{font-family:'Cascadia Code','JetBrains Mono',Consolas,Menlo,monospace}
   .c{transform-box:fill-box;transform-origin:center}
-  .float{animation:float 6s ease-in-out infinite}
-  .tw{animation:tw 3s ease-in-out infinite}
-  .aurora{animation:aurora 12s ease-in-out infinite alternate}
-  .blink{animation:blink 5s infinite}
-  .trace{animation:trace 7s linear infinite}
-  @keyframes float{50%{transform:translateY(-11px)}}
-  @keyframes tw{0%,100%{opacity:.2;transform:scale(.6)}50%{opacity:1;transform:scale(1.1)}}
-  @keyframes aurora{to{transform:translateX(70px) scale(1.12)}}
+  .float{animation:float 5s ease-in-out infinite}
+  .bob{animation:bob 3.4s ease-in-out infinite}
+  .tw{animation:tw 2.6s ease-in-out infinite}
+  .spin{animation:spin 14s linear infinite}
+  .drift{animation:drift 16s ease-in-out infinite alternate}
+  .blink{animation:blink 4.5s infinite}
+  @keyframes float{50%{transform:translateY(-16px)}}
+  @keyframes bob{50%{transform:translateY(-7px) rotate(4deg)}}
+  @keyframes tw{0%,100%{opacity:.25;transform:scale(.6)}50%{opacity:1;transform:scale(1.15)}}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @keyframes drift{to{transform:translate(70px,34px) scale(1.18)}}
   @keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
-  @keyframes trace{to{stroke-dashoffset:-1000}}
-.shine{animation:sh 4.5s ease-in-out infinite}@keyframes sh{35%,100%{transform:translateX(320px)}}
-  .lift{animation:lift 3s ease-in-out infinite}@keyframes lift{50%{transform:translateY(-4px)}}</style>
-<defs>
-  <linearGradient id="canvas" gradientUnits="userSpaceOnUse" x1="-250" y1="0" x2="750" y2="0"><stop offset="0" stop-color="#ffe3f0"/><stop offset=".5" stop-color="#f0e7ff"/><stop offset="1" stop-color="#e0ecff"/></linearGradient>
-  <linearGradient id="duo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8f74e8"/><stop offset="1" stop-color="#e8709f"/></linearGradient>
-  <radialGradient id="g-lilac"><stop offset="0" stop-color="#cdbbff" stop-opacity=".75"/><stop offset="1" stop-color="#cdbbff" stop-opacity="0"/></radialGradient><radialGradient id="g-pink"><stop offset="0" stop-color="#ffc2d9" stop-opacity=".75"/><stop offset="1" stop-color="#ffc2d9" stop-opacity="0"/></radialGradient><radialGradient id="g-peach"><stop offset="0" stop-color="#ffd4b8" stop-opacity=".75"/><stop offset="1" stop-color="#ffd4b8" stop-opacity="0"/></radialGradient><radialGradient id="g-mint"><stop offset="0" stop-color="#bdf0da" stop-opacity=".75"/><stop offset="1" stop-color="#bdf0da" stop-opacity="0"/></radialGradient><radialGradient id="g-sky"><stop offset="0" stop-color="#c3e4ff" stop-opacity=".75"/><stop offset="1" stop-color="#c3e4ff" stop-opacity="0"/></radialGradient>
-  
-</defs>
-<rect x="-2" y="-2" width="254" height="78" fill="url(#canvas)"/>
-<clipPath id="b"><rect x="31" y="13" width="202" height="46" rx="23"/></clipPath>
-<g class="lift" style="animation-delay:-0.5s">
-  <rect x="31" y="13" width="202" height="46" rx="23" fill="#c3e4ff"/>
-  <g clip-path="url(#b)"><g transform="skewX(-20)"><rect class="shine" style="animation-delay:0.35s" x="-19" width="34" height="74" fill="#fff" opacity=".6"/></g></g>
-  <rect x="31" y="13" width="202" height="46" rx="23" fill="none" stroke="#fff" stroke-width="3"/>
-  <g transform="translate(91 36)" fill="none" stroke="#3d3360" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="-9" y="-9" width="18" height="18" rx="4"/><path d="M-4-1v5M-4-4.5v.1M1 4V-1M1 1.5a2.5 2.5 0 0 1 5 0V4"/></g>
-  <text x="110" y="42" font-size="17" font-weight="700">LinkedIn</text>
+.bob2{animation:b2 2.8s ease-in-out infinite}
+  @keyframes b2{50%{transform:translateY(-6px)}}
+  .shine{animation:sh 3.5s ease-in-out infinite}
+  @keyframes sh{40%,100%{transform:translateX(300px)}}</style>
+<clipPath id="b"><rect x="8" y="12" width="204" height="48" rx="24"/></clipPath>
+<g class="c bob2" style="animation-delay:0.25s">
+  <rect x="8" y="12" width="204" height="48" rx="24" fill="#e9e3fb"/>
+  <g clip-path="url(#b)"><g transform="skewX(-20)"><rect class="shine" x="-30" y="0" width="34" height="70" fill="#fff" opacity=".6"/></g></g>
+  <rect x="8" y="12" width="204" height="48" rx="24" fill="none" stroke="#3d3360" stroke-width="2.5"/>
+  <text x="110" y="43" text-anchor="middle" font-size="19" font-weight="800">💼 LinkedIn</text>
 </g>
 </svg>
