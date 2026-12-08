@@ -1,18 +1,33 @@
-# 💫 About Me:
-👋 Hi there, I’m Vanshika Bhojani<br>Passionate about turning ideas into code 💻<br>Curious learner | Problem solver | Tech enthusiast 🚀<br>Currently exploring Java, DSA & System Design<br>Let’s build something amazing together!<br>Funfact : I talk to my code… and yes, sometimes it talks back 👻
+<div align="center">
 
+<a href="https://portfolio-sabtt9.amplify.app/"><img src="assets/hero.svg" width="100%" alt="Vanshika Bhojani, Associate Product Engineer. A floating pastel ghost codes on a tiny laptop."></a>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/vanshika-bhojani-1a459b250) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vanshikabhojani@gmail.com) 
+<a href="https://portfolio-sabtt9.amplify.app/"><img src="assets/btn-portfolio.svg" width="22%" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/vanshika-bhojani-1a459b250/"><img src="assets/btn-linkedin.svg" width="22%" alt="LinkedIn"></a>
+<a href="mailto:vanshikabhojani@gmail.com"><img src="assets/btn-email.svg" width="22%" alt="Email"></a>
+<a href="https://leetcode.com/u/vanshikabhojani/"><img src="assets/btn-leetcode.svg" width="22%" alt="LeetCode"></a>
 
-# 💻 Tech Stack:
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Van1841&theme=blue_navy&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Van1841&theme=blue_navy&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Van1841&theme=blue_navy&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<img src="assets/title-about.svg" width="100%" alt="About me">
+<img src="assets/about.svg" width="100%" alt="Associate Product Engineer at Skyshine Technologies. Loves backend, AI and clean code. Learning Java, DSA and system design. Fun fact: I talk to my code, and sometimes it talks back.">
 
----
-[![](https://visitcount.itsvg.in/api?id=Van1841&icon=0&color=0)](https://visitcount.itsvg.in)
+<img src="assets/title-stack.svg" width="100%" alt="My toolbox">
+<img src="assets/stack.svg" width="100%" alt="Java, Spring Boot, Python, JavaScript, TypeScript, SQL, React, Next.js, Node.js, Express, MySQL, MongoDB, PostgreSQL, Redis, AWS, Docker, Gemini, Groq, MCP, RAG">
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<img src="assets/title-projects.svg" width="100%" alt="Things I built">
+
+<a href="https://github.com/Van1841/Coordina"><img src="assets/project-coordina.svg" width="49%" alt="Coordina, AI coordination agent for Slack"></a>
+<a href="https://github.com/Yashmusk/Scaler_WisprFlow-Hackathon"><img src="assets/project-bolona.svg" width="49%" alt="Bolona, voice-first AI learning friend"></a>
+<a href="https://github.com/Van1841/FINAL_SURAKSHACHECK"><img src="assets/project-surakshacheck.svg" width="49%" alt="SurakshaCheck, fake banking APK detector"></a>
+<a href="https://github.com/Van1841/SynapseMind"><img src="assets/project-synapsemind.svg" width="49%" alt="SynapseMind, AI-powered second brain"></a>
+<a href="https://vya-pyaar-ai.vercel.app/"><img src="assets/project-vyapyaarai.svg" width="49%" alt="VyaPyaarAI, GenAI guide for small sellers"></a>
+<a href="https://github.com/Van1841/Spring-Chat-Application"><img src="assets/project-chat.svg" width="49%" alt="Real-time chat with Spring Boot and WebSocket"></a>
+
+<img src="assets/title-journey.svg" width="100%" alt="Journey and wins">
+<img src="assets/journey.svg" width="100%" alt="VIT Vellore, then Java intern at FabHR, SDE intern at Skyshine, now Associate Product Engineer. LeetCode 1738, Meesho ScriptedByHer national finalist, Legrand scholarship.">
+
+<img src="assets/title-activity.svg" width="100%" alt="Contribution snake">
+<img src="https://raw.githubusercontent.com/Van1841/Van1841/output/snake.svg" width="100%" alt="A pink snake eating my contribution graph">
+
+<img src="assets/footer.svg" width="100%" alt="Let's build something amazing!">
+
+</div>
