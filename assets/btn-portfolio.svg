@@ -1,29 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 70" width="220" height="70" role="img" aria-label="🌸 Portfolio">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" width="200" height="60" role="img" aria-label="Portfolio">
 <style>
-  text{font-family:'Quicksand','Nunito','Segoe UI Rounded','Segoe UI',system-ui,-apple-system,sans-serif;fill:#3d3360}
+  text{font-family:'Outfit','Plus Jakarta Sans','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif;fill:#f4f0ff}
   .mono{font-family:'Cascadia Code','JetBrains Mono',Consolas,Menlo,monospace}
   .c{transform-box:fill-box;transform-origin:center}
-  .float{animation:float 5s ease-in-out infinite}
-  .bob{animation:bob 3.4s ease-in-out infinite}
-  .tw{animation:tw 2.6s ease-in-out infinite}
-  .spin{animation:spin 14s linear infinite}
-  .drift{animation:drift 16s ease-in-out infinite alternate}
-  .blink{animation:blink 4.5s infinite}
-  @keyframes float{50%{transform:translateY(-16px)}}
-  @keyframes bob{50%{transform:translateY(-7px) rotate(4deg)}}
-  @keyframes tw{0%,100%{opacity:.25;transform:scale(.6)}50%{opacity:1;transform:scale(1.15)}}
-  @keyframes spin{to{transform:rotate(360deg)}}
-  @keyframes drift{to{transform:translate(70px,34px) scale(1.18)}}
+  .float{animation:float 6s ease-in-out infinite}
+  .tw{animation:tw 3.2s ease-in-out infinite}
+  .aurora{animation:aurora 14s ease-in-out infinite alternate}
+  .blink{animation:blink 5s infinite}
+  .trace{animation:trace 7s linear infinite}
+  @keyframes float{50%{transform:translateY(-12px)}}
+  @keyframes tw{0%,100%{opacity:.15}50%{opacity:.9}}
+  @keyframes aurora{to{transform:translate(90px,26px) scale(1.25)}}
   @keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
-.bob2{animation:b2 2.8s ease-in-out infinite}
-  @keyframes b2{50%{transform:translateY(-6px)}}
-  .shine{animation:sh 3.5s ease-in-out infinite}
-  @keyframes sh{40%,100%{transform:translateX(300px)}}</style>
-<clipPath id="b"><rect x="8" y="12" width="204" height="48" rx="24"/></clipPath>
-<g class="c bob2" style="animation-delay:0s">
-  <rect x="8" y="12" width="204" height="48" rx="24" fill="#f8d0de"/>
-  <g clip-path="url(#b)"><g transform="skewX(-20)"><rect class="shine" x="-30" y="0" width="34" height="70" fill="#fff" opacity=".6"/></g></g>
-  <rect x="8" y="12" width="204" height="48" rx="24" fill="none" stroke="#3d3360" stroke-width="2.5"/>
-  <text x="110" y="43" text-anchor="middle" font-size="19" font-weight="800">🌸 Portfolio</text>
-</g>
+  @keyframes trace{to{stroke-dashoffset:-1000}}
+.shine{animation:sh 4.5s ease-in-out infinite}@keyframes sh{35%,100%{transform:translateX(300px)}}</style>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b1530"/><stop offset="1" stop-color="#110d1d"/></linearGradient>
+  <linearGradient id="duo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c4b5fd"/><stop offset="1" stop-color="#f5bdd6"/></linearGradient>
+  <radialGradient id="gl"><stop offset="0" stop-color="#c4b5fd" stop-opacity=".5"/><stop offset="1" stop-color="#c4b5fd" stop-opacity="0"/></radialGradient>
+  <radialGradient id="gb"><stop offset="0" stop-color="#f5bdd6" stop-opacity=".38"/><stop offset="1" stop-color="#f5bdd6" stop-opacity="0"/></radialGradient>
+</defs>
+<clipPath id="b"><rect x="3" y="7" width="194" height="46" rx="23"/></clipPath>
+<rect x="3" y="7" width="194" height="46" rx="23" fill="url(#bg)"/>
+<g clip-path="url(#b)"><g transform="skewX(-20)"><rect class="shine" style="animation-delay:0s" x="-40" width="36" height="60" fill="#c4b5fd" opacity=".22"/></g></g>
+<rect x="3" y="7" width="194" height="46" rx="23" fill="none" stroke="url(#duo)" stroke-width="1.6"/>
+<g transform="translate(51.25 30)" fill="none" stroke="#f5bdd6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle r="9"/><path d="M-9 0H9M0-9C-6-3-6 3 0 9C6 3 6-3 0-9"/></g>
+<text x="72.25" y="36" font-size="17" font-weight="600">Portfolio</text>
 </svg>

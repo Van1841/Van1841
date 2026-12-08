@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://portfolio-sabtt9.amplify.app/"><img src="assets/hero.svg" width="100%" alt="Vanshika Bhojani, Associate Product Engineer. A floating pastel ghost codes on a tiny laptop."></a>
+<a href="https://portfolio-sabtt9.amplify.app/"><img src="assets/hero.svg" width="100%" alt="Vanshika Bhojani, Associate Product Engineer. A glowing ghost codes while tech orbits around it."></a>
 
 <a href="https://portfolio-sabtt9.amplify.app/"><img src="assets/btn-portfolio.svg" width="22%" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/vanshika-bhojani-1a459b250/"><img src="assets/btn-linkedin.svg" width="22%" alt="LinkedIn"></a>
@@ -13,18 +13,20 @@
 <img src="assets/title-stack.svg" width="100%" alt="My toolbox">
 <img src="assets/stack.svg" width="100%" alt="Java, Spring Boot, Python, JavaScript, TypeScript, SQL, React, Next.js, Node.js, Express, MySQL, MongoDB, PostgreSQL, Redis, AWS, Docker, Gemini, Groq, MCP, RAG">
 
-<img src="assets/title-projects.svg" width="100%" alt="Things I built">
+<img src="assets/title-projects.svg" width="100%" alt="Selected work">
 
 <a href="https://github.com/Van1841/Coordina"><img src="assets/project-coordina.svg" width="32%" alt="Coordina, AI agent for Slack"></a>
 <a href="https://github.com/Yashmusk/Scaler_WisprFlow-Hackathon"><img src="assets/project-bolona.svg" width="32%" alt="Bolona, voice-first learning friend"></a>
 <a href="https://vya-pyaar-ai.vercel.app/"><img src="assets/project-vyapyaarai.svg" width="32%" alt="VyaPyaarAI, GenAI guide for sellers"></a>
 
-<p><sub><a href="https://portfolio-sabtt9.amplify.app/">see more on my portfolio →</a></sub></p>
+<a href="https://portfolio-sabtt9.amplify.app/"><img src="assets/btn-more.svg" width="32%" alt="See more on my portfolio"></a>
 
-<a href="mailto:vanshikabhojani@gmail.com?subject=Freelance%20project"><img src="assets/freelance.svg" width="100%" alt="I freelance too. Websites, web apps, backends, APIs and AI automations. Let's talk."></a>
+<a href="https://portfolio-sabtt9.amplify.app/#contact"><img src="assets/freelance.svg" width="100%" alt="Open for freelance work. Let's talk."></a>
 
 <img src="assets/title-journey.svg" width="100%" alt="Journey and wins">
 <img src="assets/journey.svg" width="100%" alt="VIT Vellore, then Java intern at FabHR, SDE intern at Skyshine, now Associate Product Engineer. LeetCode 1738, Meesho ScriptedByHer national finalist, Legrand scholarship.">
+
+<a href="https://portfolio-sabtt9.amplify.app/coffee.html"><img src="assets/coffee.svg" width="100%" alt="Buy me a coffee. The menu starts at 10 rupees."></a>
 
 <img src="assets/footer.svg" width="100%" alt="Let's build something amazing!">
 
