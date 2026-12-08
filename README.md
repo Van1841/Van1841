@@ -15,18 +15,16 @@
 
 <img src="assets/title-projects.svg" width="100%" alt="Things I built">
 
-<a href="https://github.com/Van1841/Coordina"><img src="assets/project-coordina.svg" width="49%" alt="Coordina, AI coordination agent for Slack"></a>
-<a href="https://github.com/Yashmusk/Scaler_WisprFlow-Hackathon"><img src="assets/project-bolona.svg" width="49%" alt="Bolona, voice-first AI learning friend"></a>
-<a href="https://github.com/Van1841/FINAL_SURAKSHACHECK"><img src="assets/project-surakshacheck.svg" width="49%" alt="SurakshaCheck, fake banking APK detector"></a>
-<a href="https://github.com/Van1841/SynapseMind"><img src="assets/project-synapsemind.svg" width="49%" alt="SynapseMind, AI-powered second brain"></a>
-<a href="https://vya-pyaar-ai.vercel.app/"><img src="assets/project-vyapyaarai.svg" width="49%" alt="VyaPyaarAI, GenAI guide for small sellers"></a>
-<a href="https://github.com/Van1841/Spring-Chat-Application"><img src="assets/project-chat.svg" width="49%" alt="Real-time chat with Spring Boot and WebSocket"></a>
+<a href="https://github.com/Van1841/Coordina"><img src="assets/project-coordina.svg" width="32%" alt="Coordina, AI agent for Slack"></a>
+<a href="https://github.com/Yashmusk/Scaler_WisprFlow-Hackathon"><img src="assets/project-bolona.svg" width="32%" alt="Bolona, voice-first learning friend"></a>
+<a href="https://vya-pyaar-ai.vercel.app/"><img src="assets/project-vyapyaarai.svg" width="32%" alt="VyaPyaarAI, GenAI guide for sellers"></a>
+
+<p><sub><a href="https://portfolio-sabtt9.amplify.app/">see more on my portfolio →</a></sub></p>
+
+<a href="mailto:vanshikabhojani@gmail.com?subject=Freelance%20project"><img src="assets/freelance.svg" width="100%" alt="I freelance too. Websites, web apps, backends, APIs and AI automations. Let's talk."></a>
 
 <img src="assets/title-journey.svg" width="100%" alt="Journey and wins">
 <img src="assets/journey.svg" width="100%" alt="VIT Vellore, then Java intern at FabHR, SDE intern at Skyshine, now Associate Product Engineer. LeetCode 1738, Meesho ScriptedByHer national finalist, Legrand scholarship.">
-
-<img src="assets/title-activity.svg" width="100%" alt="Contribution snake">
-<img src="https://raw.githubusercontent.com/Van1841/Van1841/output/snake.svg" width="100%" alt="A pink snake eating my contribution graph">
 
 <img src="assets/footer.svg" width="100%" alt="Let's build something amazing!">
 

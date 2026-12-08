@@ -16,8 +16,8 @@
   @keyframes drift{to{transform:translate(70px,34px) scale(1.18)}}
   @keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
 </style>
-<rect x="337" y="12" width="326" height="52" rx="26" fill="#ffd4b8" stroke="#fff" stroke-width="5"/>
+<rect x="337" y="12" width="326" height="52" rx="26" fill="#fbe3eb" stroke="#fff" stroke-width="5"/>
 <text x="500" y="48" text-anchor="middle" font-size="28" font-weight="800">journey + wins</text>
-<g transform="translate(307 38)"><path class="c tw" style="animation-delay:0s" fill="#8f74e8" d="M0 -15Q2.6999999999999997 -2.6999999999999997 15 0Q2.6999999999999997 2.6999999999999997 0 15Q-2.6999999999999997 2.6999999999999997 -15 0Q-2.6999999999999997 -2.6999999999999997 0 -15Z"/></g><g transform="translate(275 24)"><path class="c tw" style="animation-delay:0.8s" fill="#e8709f" d="M0 -8Q1.44 -1.44 8 0Q1.44 1.44 0 8Q-1.44 1.44 -8 0Q-1.44 -1.44 0 -8Z"/></g>
-<g transform="translate(693 38)"><path class="c tw" style="animation-delay:1.2s" fill="#e8709f" d="M0 -15Q2.6999999999999997 -2.6999999999999997 15 0Q2.6999999999999997 2.6999999999999997 0 15Q-2.6999999999999997 2.6999999999999997 -15 0Q-2.6999999999999997 -2.6999999999999997 0 -15Z"/></g><g transform="translate(725 52)"><path class="c tw" style="animation-delay:0.4s" fill="#8f74e8" d="M0 -8Q1.44 -1.44 8 0Q1.44 1.44 0 8Q-1.44 1.44 -8 0Q-1.44 -1.44 0 -8Z"/></g>
+<g transform="translate(307 38)"><path class="c tw" style="animation-delay:0s" fill="#8a76c9" d="M0 -15Q2.6999999999999997 -2.6999999999999997 15 0Q2.6999999999999997 2.6999999999999997 0 15Q-2.6999999999999997 2.6999999999999997 -15 0Q-2.6999999999999997 -2.6999999999999997 0 -15Z"/></g><g transform="translate(275 24)"><path class="c tw" style="animation-delay:0.8s" fill="#d57a9c" d="M0 -8Q1.44 -1.44 8 0Q1.44 1.44 0 8Q-1.44 1.44 -8 0Q-1.44 -1.44 0 -8Z"/></g>
+<g transform="translate(693 38)"><path class="c tw" style="animation-delay:1.2s" fill="#d57a9c" d="M0 -15Q2.6999999999999997 -2.6999999999999997 15 0Q2.6999999999999997 2.6999999999999997 0 15Q-2.6999999999999997 2.6999999999999997 -15 0Q-2.6999999999999997 -2.6999999999999997 0 -15Z"/></g><g transform="translate(725 52)"><path class="c tw" style="animation-delay:0.4s" fill="#8a76c9" d="M0 -8Q1.44 -1.44 8 0Q1.44 1.44 0 8Q-1.44 1.44 -8 0Q-1.44 -1.44 0 -8Z"/></g>
 </svg>

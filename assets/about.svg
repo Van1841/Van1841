@@ -26,7 +26,7 @@
 
 <defs>
   <linearGradient id="a" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#efe8ff"/><stop offset="1" stop-color="#ffeaf3"/>
+    <stop offset="0" stop-color="#eee9fb"/><stop offset="1" stop-color="#fbeaf1"/>
   </linearGradient>
   <clipPath id="ac"><rect width="1000" height="390" rx="28"/></clipPath>
 </defs>
@@ -34,30 +34,30 @@
 <g clip-path="url(#ac)">
   <rect width="1000" height="390" fill="url(#a)"/>
   <rect x="18" y="18" width="964" height="354" rx="20" fill="#fff" opacity=".82"/>
-  <circle cx="48" cy="48" r="8" fill="#ff9fb4"/><circle cx="74" cy="48" r="8" fill="#ffd77a"/><circle cx="100" cy="48" r="8" fill="#8fe0b4"/>
-  <rect x="130" y="32" width="150" height="32" rx="10" fill="#cdbbff" opacity=".6"/>
+  <circle cx="48" cy="48" r="8" fill="#f8d0de"/><circle cx="74" cy="48" r="8" fill="#d6caf7"/><circle cx="100" cy="48" r="8" fill="#fbe3eb"/>
+  <rect x="130" y="32" width="150" height="32" rx="10" fill="#d6caf7" opacity=".6"/>
   <text class="mono" x="205" y="54" text-anchor="middle" font-size="15" font-weight="700">Vanshika.java</text>
   <clipPath id="l0"><rect x="80" y="86" height="32" width="0"><animate attributeName="width" dur="14s" repeatCount="indefinite" values="0;0;880;880;0" keyTimes="0;0.029;0.086;.96;1"/></rect></clipPath>
 <text class="mono" x="52" y="108" font-size="15" text-anchor="end" style="fill:#b7aed6">1</text>
-<text class="mono" xml:space="preserve" clip-path="url(#l0)" x="80" y="108" font-size="17" font-weight="600"><tspan style="fill:#c3508a">class </tspan><tspan style="fill:#6c4fd0">Vanshika </tspan><tspan style="fill:#3d3360">{</tspan></text>
+<text class="mono" xml:space="preserve" clip-path="url(#l0)" x="80" y="108" font-size="17" font-weight="600"><tspan style="fill:#b85a80">class </tspan><tspan style="fill:#6f5ab5">Vanshika </tspan><tspan style="fill:#3d3360">{</tspan></text>
 <clipPath id="l1"><rect x="80" y="120" height="32" width="0"><animate attributeName="width" dur="14s" repeatCount="indefinite" values="0;0;880;880;0" keyTimes="0;0.079;0.136;.96;1"/></rect></clipPath>
 <text class="mono" x="52" y="142" font-size="15" text-anchor="end" style="fill:#b7aed6">2</text>
-<text class="mono" xml:space="preserve" clip-path="url(#l1)" x="80" y="142" font-size="17" font-weight="600"><tspan style="fill:#6c4fd0">  String </tspan><tspan style="fill:#3d3360">role      = </tspan><tspan style="fill:#2f8f6b">"Associate Product Engineer"</tspan><tspan style="fill:#3d3360">;</tspan></text>
+<text class="mono" xml:space="preserve" clip-path="url(#l1)" x="80" y="142" font-size="17" font-weight="600"><tspan style="fill:#6f5ab5">  String </tspan><tspan style="fill:#3d3360">role      = </tspan><tspan style="fill:#b85a80">"Associate Product Engineer"</tspan><tspan style="fill:#3d3360">;</tspan></text>
 <clipPath id="l2"><rect x="80" y="154" height="32" width="0"><animate attributeName="width" dur="14s" repeatCount="indefinite" values="0;0;880;880;0" keyTimes="0;0.129;0.186;.96;1"/></rect></clipPath>
 <text class="mono" x="52" y="176" font-size="15" text-anchor="end" style="fill:#b7aed6">3</text>
-<text class="mono" xml:space="preserve" clip-path="url(#l2)" x="80" y="176" font-size="17" font-weight="600"><tspan style="fill:#6c4fd0">  String </tspan><tspan style="fill:#3d3360">at        = </tspan><tspan style="fill:#2f8f6b">"Skyshine Technologies"</tspan><tspan style="fill:#3d3360">;</tspan></text>
+<text class="mono" xml:space="preserve" clip-path="url(#l2)" x="80" y="176" font-size="17" font-weight="600"><tspan style="fill:#6f5ab5">  String </tspan><tspan style="fill:#3d3360">at        = </tspan><tspan style="fill:#b85a80">"Skyshine Technologies"</tspan><tspan style="fill:#3d3360">;</tspan></text>
 <clipPath id="l3"><rect x="80" y="188" height="32" width="0"><animate attributeName="width" dur="14s" repeatCount="indefinite" values="0;0;880;880;0" keyTimes="0;0.179;0.236;.96;1"/></rect></clipPath>
 <text class="mono" x="52" y="210" font-size="15" text-anchor="end" style="fill:#b7aed6">4</text>
-<text class="mono" xml:space="preserve" clip-path="url(#l3)" x="80" y="210" font-size="17" font-weight="600"><tspan style="fill:#6c4fd0">  String[] </tspan><tspan style="fill:#3d3360">loves   = { </tspan><tspan style="fill:#2f8f6b">"backend"</tspan><tspan style="fill:#3d3360">, </tspan><tspan style="fill:#2f8f6b">"AI"</tspan><tspan style="fill:#3d3360">, </tspan><tspan style="fill:#2f8f6b">"clean code"</tspan><tspan style="fill:#3d3360"> };</tspan></text>
+<text class="mono" xml:space="preserve" clip-path="url(#l3)" x="80" y="210" font-size="17" font-weight="600"><tspan style="fill:#6f5ab5">  String[] </tspan><tspan style="fill:#3d3360">loves   = { </tspan><tspan style="fill:#b85a80">"backend"</tspan><tspan style="fill:#3d3360">, </tspan><tspan style="fill:#b85a80">"AI"</tspan><tspan style="fill:#3d3360">, </tspan><tspan style="fill:#b85a80">"clean code"</tspan><tspan style="fill:#3d3360"> };</tspan></text>
 <clipPath id="l4"><rect x="80" y="222" height="32" width="0"><animate attributeName="width" dur="14s" repeatCount="indefinite" values="0;0;880;880;0" keyTimes="0;0.229;0.286;.96;1"/></rect></clipPath>
 <text class="mono" x="52" y="244" font-size="15" text-anchor="end" style="fill:#b7aed6">5</text>
-<text class="mono" xml:space="preserve" clip-path="url(#l4)" x="80" y="244" font-size="17" font-weight="600"><tspan style="fill:#6c4fd0">  String[] </tspan><tspan style="fill:#3d3360">learning = { </tspan><tspan style="fill:#2f8f6b">"Java"</tspan><tspan style="fill:#3d3360">, </tspan><tspan style="fill:#2f8f6b">"DSA"</tspan><tspan style="fill:#3d3360">, </tspan><tspan style="fill:#2f8f6b">"System Design"</tspan><tspan style="fill:#3d3360"> };</tspan></text>
+<text class="mono" xml:space="preserve" clip-path="url(#l4)" x="80" y="244" font-size="17" font-weight="600"><tspan style="fill:#6f5ab5">  String[] </tspan><tspan style="fill:#3d3360">learning = { </tspan><tspan style="fill:#b85a80">"Java"</tspan><tspan style="fill:#3d3360">, </tspan><tspan style="fill:#b85a80">"DSA"</tspan><tspan style="fill:#3d3360">, </tspan><tspan style="fill:#b85a80">"System Design"</tspan><tspan style="fill:#3d3360"> };</tspan></text>
 <clipPath id="l5"><rect x="80" y="256" height="32" width="0"><animate attributeName="width" dur="14s" repeatCount="indefinite" values="0;0;880;880;0" keyTimes="0;0.279;0.336;.96;1"/></rect></clipPath>
 <text class="mono" x="52" y="278" font-size="15" text-anchor="end" style="fill:#b7aed6">6</text>
 <text class="mono" xml:space="preserve" clip-path="url(#l5)" x="80" y="278" font-size="17" font-weight="600"><tspan style="fill:#8a80ad">  // fun fact: i talk to my code… and sometimes it talks back 👻</tspan></text>
 <clipPath id="l6"><rect x="80" y="290" height="32" width="0"><animate attributeName="width" dur="14s" repeatCount="indefinite" values="0;0;880;880;0" keyTimes="0;0.329;0.386;.96;1"/></rect></clipPath>
 <text class="mono" x="52" y="312" font-size="15" text-anchor="end" style="fill:#b7aed6">7</text>
-<text class="mono" xml:space="preserve" clip-path="url(#l6)" x="80" y="312" font-size="17" font-weight="600"><tspan style="fill:#c3508a">  void </tspan><tspan style="fill:#3d3360">collab() { </tspan><tspan style="fill:#6c4fd0">build</tspan><tspan style="fill:#3d3360">(</tspan><tspan style="fill:#2f8f6b">"something amazing"</tspan><tspan style="fill:#3d3360">); }</tspan></text>
+<text class="mono" xml:space="preserve" clip-path="url(#l6)" x="80" y="312" font-size="17" font-weight="600"><tspan style="fill:#b85a80">  void </tspan><tspan style="fill:#3d3360">collab() { </tspan><tspan style="fill:#6f5ab5">build</tspan><tspan style="fill:#3d3360">(</tspan><tspan style="fill:#b85a80">"something amazing"</tspan><tspan style="fill:#3d3360">); }</tspan></text>
 <clipPath id="l7"><rect x="80" y="324" height="32" width="0"><animate attributeName="width" dur="14s" repeatCount="indefinite" values="0;0;880;880;0" keyTimes="0;0.379;0.436;.96;1"/></rect></clipPath>
 <text class="mono" x="52" y="346" font-size="15" text-anchor="end" style="fill:#b7aed6">8</text>
 <text class="mono" xml:space="preserve" clip-path="url(#l7)" x="80" y="346" font-size="17" font-weight="600"><tspan style="fill:#3d3360">}</tspan></text>
@@ -73,20 +73,20 @@
     </path>
     <!-- headphones -->
     <path d="M-72-18C-74-76-40-102 0-102S74-76 72-18" fill="none" stroke="#3d3360" stroke-width="9" stroke-linecap="round"/>
-    <path d="M-72-18C-74-76-40-102 0-102S74-76 72-18" fill="none" stroke="#cdbbff" stroke-width="4" stroke-linecap="round"/>
-    <rect x="-86" y="-34" width="24" height="42" rx="11" fill="#ffc2d9" stroke="#3d3360" stroke-width="3.5"/>
-    <rect x="62" y="-34" width="24" height="42" rx="11" fill="#ffc2d9" stroke="#3d3360" stroke-width="3.5"/>
+    <path d="M-72-18C-74-76-40-102 0-102S74-76 72-18" fill="none" stroke="#d6caf7" stroke-width="4" stroke-linecap="round"/>
+    <rect x="-86" y="-34" width="24" height="42" rx="11" fill="#f8d0de" stroke="#3d3360" stroke-width="3.5"/>
+    <rect x="62" y="-34" width="24" height="42" rx="11" fill="#f8d0de" stroke="#3d3360" stroke-width="3.5"/>
     <!-- face -->
     <g class="c blink">
       <ellipse cx="-24" cy="-20" rx="9" ry="12" fill="#3d3360"/><ellipse cx="24" cy="-20" rx="9" ry="12" fill="#3d3360"/>
       <circle cx="-21" cy="-25" r="3.4" fill="#fff"/><circle cx="27" cy="-25" r="3.4" fill="#fff"/>
     </g>
-    <ellipse cx="-43" cy="-1" rx="11" ry="6.5" fill="#e8709f" opacity=".45"/>
-    <ellipse cx="43" cy="-1" rx="11" ry="6.5" fill="#e8709f" opacity=".45"/>
+    <ellipse cx="-43" cy="-1" rx="11" ry="6.5" fill="#d57a9c" opacity=".45"/>
+    <ellipse cx="43" cy="-1" rx="11" ry="6.5" fill="#d57a9c" opacity=".45"/>
     <path d="M-11-3Q0 12 11-3Z" fill="#3d3360" stroke="#3d3360" stroke-width="3" stroke-linejoin="round"/>
     <g transform="translate(66 20)"><g class="wave"><ellipse cx="17" cy="-8" rx="21" ry="11" transform="rotate(-35 17 -8)" fill="#fff" stroke="#3d3360" stroke-width="3.5"/></g></g>
   </g>
 </g></g>
-  <g transform="translate(940 60)"><path class="c tw" style="animation-delay:0s" fill="#e8709f" d="M0 -12Q2.16 -2.16 12 0Q2.16 2.16 0 12Q-2.16 2.16 -12 0Q-2.16 -2.16 0 -12Z"/></g><g transform="translate(820 108)"><path class="c tw" style="animation-delay:1s" fill="#8f74e8" d="M0 -8Q1.44 -1.44 8 0Q1.44 1.44 0 8Q-1.44 1.44 -8 0Q-1.44 -1.44 0 -8Z"/></g>
+  <g transform="translate(940 60)"><path class="c tw" style="animation-delay:0s" fill="#d57a9c" d="M0 -12Q2.16 -2.16 12 0Q2.16 2.16 0 12Q-2.16 2.16 -12 0Q-2.16 -2.16 0 -12Z"/></g><g transform="translate(820 108)"><path class="c tw" style="animation-delay:1s" fill="#8a76c9" d="M0 -8Q1.44 -1.44 8 0Q1.44 1.44 0 8Q-1.44 1.44 -8 0Q-1.44 -1.44 0 -8Z"/></g>
 </g>
 </svg>
